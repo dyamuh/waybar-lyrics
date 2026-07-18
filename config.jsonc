@@ -1,0 +1,12 @@
+{
+    "custom/lyrics": {
+        "return-type": "json",
+        "exec": "python3 lyrics.py",
+        "restart-interval": 2,
+        "tooltip": true,
+        "escape": true,
+        "on-click": "playerctl play-pause",
+        "on-scroll-up": "playerctl previous",
+        "on-scroll-down": "playerctl next"
+    }
+}
