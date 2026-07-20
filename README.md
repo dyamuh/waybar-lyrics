@@ -1,6 +1,6 @@
 # waybar-lyrics
 
-Add synced live lyrics onto your Waybar with this custom module using a Python script that interacts with the open source Lyrica API to pull live lyrics and display them anywhere onto your Waybar.
+Add synced live lyrics onto your Waybar with this custom module using a Python script that interacts with the open source Lyrica API to pull live lyrics and display them anywhere onto your Waybar. No unknown packages that require building, just one simple Python script.
 
 ## Usage
 
